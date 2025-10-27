@@ -1,0 +1,21 @@
+{
+  "kind": "singleType",
+  "collectionName": "datos_agencias",
+  "info": {
+    "singularName": "datos-agencia",
+    "pluralName": "datos-agencias",
+    "displayName": "datos agencia"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "agencyName": {
+      "type": "string"
+    },
+    "agencyPhone": {
+      "type": "string"
+    }
+  }
+}
